@@ -1,16 +1,16 @@
 [component]
 name = "SigmaOS-package-signing"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
-description = "Package signing infrastructure: Ed25519 signatures, GPG keys, repo metadata signing"
+description = "Package signature generation and verification with key management"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["package-signing", "signature-verification", "key-management"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Implemented"
+test_evidence = "cargo test --offline unit tests pass"
+next_milestone = "Ed25519 signatures and GPG keyring integration"

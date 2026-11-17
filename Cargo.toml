@@ -1,0 +1,13 @@
+[package]
+name = "sigmaos-package-signing"
+version = "0.1.0"
+edition = "2021"
+description = "Package signature generation and verification for SigmaOS"
+license = "MIT"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-signing"
+
+[dependencies]
+
+[lib]
+name = "sigmaos_package_signing"
+path = "src/lib.rs"
