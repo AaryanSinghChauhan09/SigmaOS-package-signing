@@ -107,7 +107,11 @@ impl PackageSigner {
 
     fn compute_signature(&self, hash: &str, key_id: &str) -> String {
         // Simple XOR-based signature for demo (NOT cryptographically secure)
-        let key = self.keys.get(key_id).map(|k| k.as_slice()).unwrap_or(b"default");
+        let key = self
+            .keys
+            .get(key_id)
+            .map(|k| k.as_slice())
+            .unwrap_or(b"default");
         let mut sig = String::new();
         for (i, ch) in hash.chars().enumerate() {
             let key_byte = key.get(i % key.len()).copied().unwrap_or(0);
