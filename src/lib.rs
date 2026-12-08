@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! Package signing and verification for SigmaOS.
 //!
 //! Provides cryptographic signature generation and verification for package files.
