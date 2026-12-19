@@ -1,6 +1,6 @@
 ---
 name: sigmaos-package-signing-maintenance
-description: Maintain SigmaOS-package-signing (system): Package signature generation and verification with key management
+description: "Maintain SigmaOS-package-signing (system): Package signature generation and verification with key management"
 ---
 
 # SigmaOS-package-signing Maintenance & Parity Skill
