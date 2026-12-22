@@ -4,7 +4,7 @@ Package signature generation and verification with key management
 
 ## Component contract
 
-- **Provides:** package-signing, signature-verification, key-management
+- **Provides:** `package-signing`, `signature-verification`, `key-management`
 - **Maturity:** Implemented
 - **Language:** rust
 
