@@ -2,7 +2,7 @@
 name = "sigmaos-package-signing"
 version = "0.1.0"
 edition = "2021"
-description = "Package signature generation and verification for SigmaOS"
+description = "Package signature generation and verification with key management"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-package-signing"
 
